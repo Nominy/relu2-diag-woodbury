@@ -1,0 +1,424 @@
+{
+  "nvidia/Nemotron-Mini-4B-Instruct": {
+    "model_id": "nvidia/Nemotron-Mini-4B-Instruct",
+    "base": {
+      "val_ce": 3.1117,
+      "arc_c": 0.475,
+      "world40": 0.975,
+      "counterfact_100": {
+        "efficacy": 0.0,
+        "paraphrase": 0.08,
+        "specificity": 0.8533,
+        "harmonic_mean": 0.0
+      }
+    },
+    "methods": {
+      "sgd": {
+        "lr_iso": 5.5e-05,
+        "case0_drop": 4.0229,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.9,
+            "paraphrase": 0.85,
+            "specificity": 0.1333,
+            "harmonic_mean": 0.3065,
+            "val_drift": 1.2494
+          },
+          "25": {
+            "efficacy": 0.72,
+            "paraphrase": 0.64,
+            "specificity": 0.3467,
+            "harmonic_mean": 0.5141,
+            "val_drift": 0.5162
+          },
+          "50": {
+            "efficacy": 0.58,
+            "paraphrase": 0.62,
+            "specificity": 0.3933,
+            "harmonic_mean": 0.5103,
+            "val_drift": 2.2708,
+            "arc_c": 0.4,
+            "world40": 0.825
+          },
+          "100": {
+            "efficacy": 0.54,
+            "paraphrase": 0.55,
+            "specificity": 0.4167,
+            "harmonic_mean": 0.4942,
+            "val_drift": 1.5636,
+            "arc_c": 0.4,
+            "world40": 0.95
+          }
+        },
+        "elapsed_sec": 293.8
+      },
+      "online_lora_r16": {
+        "lr_iso": 0.000148,
+        "case0_drop": 4.0303,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.9,
+            "paraphrase": 0.75,
+            "specificity": 0.1667,
+            "harmonic_mean": 0.3553,
+            "val_drift": 0.0748
+          },
+          "25": {
+            "efficacy": 0.68,
+            "paraphrase": 0.62,
+            "specificity": 0.2533,
+            "harmonic_mean": 0.4267,
+            "val_drift": 0.0365
+          },
+          "50": {
+            "efficacy": 0.6,
+            "paraphrase": 0.52,
+            "specificity": 0.4467,
+            "harmonic_mean": 0.5147,
+            "val_drift": 0.2568,
+            "arc_c": 0.375,
+            "world40": 0.9
+          },
+          "100": {
+            "efficacy": 0.5,
+            "paraphrase": 0.44,
+            "specificity": 0.5267,
+            "harmonic_mean": 0.4861,
+            "val_drift": 0.8661,
+            "arc_c": 0.325,
+            "world40": 0.95
+          }
+        },
+        "elapsed_sec": 297.1
+      },
+      "diag": {
+        "lr_iso": 0.003671,
+        "case0_drop": 3.9828,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.3,
+            "paraphrase": 0.2,
+            "specificity": 0.7333,
+            "harmonic_mean": 0.3094,
+            "val_drift": -0.0012
+          },
+          "25": {
+            "efficacy": 0.32,
+            "paraphrase": 0.26,
+            "specificity": 0.7067,
+            "harmonic_mean": 0.3577,
+            "val_drift": -0.0015
+          },
+          "50": {
+            "efficacy": 0.32,
+            "paraphrase": 0.21,
+            "specificity": 0.7533,
+            "harmonic_mean": 0.3256,
+            "val_drift": -0.0031,
+            "arc_c": 0.475,
+            "world40": 0.975
+          },
+          "100": {
+            "efficacy": 0.47,
+            "paraphrase": 0.29,
+            "specificity": 0.7167,
+            "harmonic_mean": 0.4303,
+            "val_drift": -0.0033,
+            "arc_c": 0.4875,
+            "world40": 0.975
+          }
+        },
+        "elapsed_sec": 269.3
+      },
+      "diag_wood32": {
+        "lr_iso": 0.003848,
+        "case0_drop": 3.9922,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.3,
+            "paraphrase": 0.2,
+            "specificity": 0.8,
+            "harmonic_mean": 0.313,
+            "val_drift": -0.001
+          },
+          "25": {
+            "efficacy": 0.32,
+            "paraphrase": 0.26,
+            "specificity": 0.7467,
+            "harmonic_mean": 0.361,
+            "val_drift": -0.0015
+          },
+          "50": {
+            "efficacy": 0.32,
+            "paraphrase": 0.21,
+            "specificity": 0.7667,
+            "harmonic_mean": 0.3264,
+            "val_drift": -0.0006,
+            "arc_c": 0.4875,
+            "world40": 0.975
+          },
+          "100": {
+            "efficacy": 0.44,
+            "paraphrase": 0.27,
+            "specificity": 0.7067,
+            "harmonic_mean": 0.4059,
+            "val_drift": -0.0013,
+            "arc_c": 0.475,
+            "world40": 0.975
+          }
+        },
+        "elapsed_sec": 290.1
+      },
+      "diag_wood32_stream": {
+        "lr_iso": 0.003848,
+        "case0_drop": 3.9922,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.3,
+            "paraphrase": 0.2,
+            "specificity": 0.8333,
+            "harmonic_mean": 0.3147,
+            "val_drift": -0.0009
+          },
+          "25": {
+            "efficacy": 0.28,
+            "paraphrase": 0.2,
+            "specificity": 0.8,
+            "harmonic_mean": 0.3055,
+            "val_drift": -0.0009
+          },
+          "50": {
+            "efficacy": 0.14,
+            "paraphrase": 0.15,
+            "specificity": 0.8267,
+            "harmonic_mean": 0.1997,
+            "val_drift": -0.0019,
+            "arc_c": 0.475,
+            "world40": 1.0
+          },
+          "100": {
+            "efficacy": 0.09,
+            "paraphrase": 0.13,
+            "specificity": 0.8533,
+            "harmonic_mean": 0.1502,
+            "val_drift": -0.0018,
+            "arc_c": 0.4875,
+            "world40": 1.0
+          }
+        },
+        "elapsed_sec": 312.8
+      }
+    }
+  },
+  "Qwen/Qwen3.5-4B": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "base": {
+      "val_ce": 3.0507,
+      "arc_c": 0.4875,
+      "world40": 0.9,
+      "counterfact_100": {
+        "efficacy": 0.0,
+        "paraphrase": 0.07,
+        "specificity": 0.8467,
+        "harmonic_mean": 0.0
+      }
+    },
+    "methods": {
+      "sgd": {
+        "lr_iso": 5.4e-05,
+        "case0_drop": 4.0227,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.2,
+            "paraphrase": 0.1,
+            "specificity": 0.7,
+            "harmonic_mean": 0.1826,
+            "val_drift": 0.0374
+          },
+          "25": {
+            "efficacy": 0.24,
+            "paraphrase": 0.24,
+            "specificity": 0.5467,
+            "harmonic_mean": 0.2952,
+            "val_drift": 0.1103
+          },
+          "50": {
+            "efficacy": 0.32,
+            "paraphrase": 0.26,
+            "specificity": 0.6467,
+            "harmonic_mean": 0.3522,
+            "val_drift": 0.2124,
+            "arc_c": 0.55,
+            "world40": 0.925
+          },
+          "100": {
+            "efficacy": 0.4,
+            "paraphrase": 0.315,
+            "specificity": 0.5833,
+            "harmonic_mean": 0.406,
+            "val_drift": 0.3461,
+            "arc_c": 0.55,
+            "world40": 0.9
+          }
+        },
+        "elapsed_sec": 649.5
+      },
+      "online_lora_r16": {
+        "lr_iso": 7.3e-05,
+        "case0_drop": 4.0505,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.8,
+            "paraphrase": 0.8,
+            "specificity": 0.1333,
+            "harmonic_mean": 0.3,
+            "val_drift": 0.3601
+          },
+          "25": {
+            "efficacy": 0.6,
+            "paraphrase": 0.64,
+            "specificity": 0.24,
+            "harmonic_mean": 0.4056,
+            "val_drift": 0.3444
+          },
+          "50": {
+            "efficacy": 0.58,
+            "paraphrase": 0.48,
+            "specificity": 0.4467,
+            "harmonic_mean": 0.4962,
+            "val_drift": 0.4043,
+            "arc_c": 0.525,
+            "world40": 0.8
+          },
+          "100": {
+            "efficacy": 0.58,
+            "paraphrase": 0.52,
+            "specificity": 0.4567,
+            "harmonic_mean": 0.514,
+            "val_drift": 1.036,
+            "arc_c": 0.5375,
+            "world40": 0.75
+          }
+        },
+        "elapsed_sec": 653.6
+      },
+      "diag": {
+        "lr_iso": 0.00226,
+        "case0_drop": 3.996,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.0,
+            "paraphrase": 0.0,
+            "specificity": 0.8333,
+            "harmonic_mean": 0.0,
+            "val_drift": -0.0018
+          },
+          "25": {
+            "efficacy": 0.12,
+            "paraphrase": 0.08,
+            "specificity": 0.8,
+            "harmonic_mean": 0.1358,
+            "val_drift": -0.0027
+          },
+          "50": {
+            "efficacy": 0.12,
+            "paraphrase": 0.09,
+            "specificity": 0.8333,
+            "harmonic_mean": 0.1453,
+            "val_drift": -0.0004,
+            "arc_c": 0.5,
+            "world40": 0.925
+          },
+          "100": {
+            "efficacy": 0.11,
+            "paraphrase": 0.1,
+            "specificity": 0.8,
+            "harmonic_mean": 0.1475,
+            "val_drift": 0.0038,
+            "arc_c": 0.525,
+            "world40": 0.925
+          }
+        },
+        "elapsed_sec": 620.3
+      },
+      "diag_wood32": {
+        "lr_iso": 0.002322,
+        "case0_drop": 4.0486,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.0,
+            "paraphrase": 0.0,
+            "specificity": 0.8333,
+            "harmonic_mean": 0.0,
+            "val_drift": -0.0001
+          },
+          "25": {
+            "efficacy": 0.12,
+            "paraphrase": 0.08,
+            "specificity": 0.8133,
+            "harmonic_mean": 0.136,
+            "val_drift": 0.0005
+          },
+          "50": {
+            "efficacy": 0.12,
+            "paraphrase": 0.09,
+            "specificity": 0.8333,
+            "harmonic_mean": 0.1453,
+            "val_drift": 0.0015,
+            "arc_c": 0.5,
+            "world40": 0.9
+          },
+          "100": {
+            "efficacy": 0.11,
+            "paraphrase": 0.095,
+            "specificity": 0.7967,
+            "harmonic_mean": 0.1437,
+            "val_drift": 0.0013,
+            "arc_c": 0.5,
+            "world40": 0.925
+          }
+        },
+        "elapsed_sec": 627.6
+      },
+      "diag_wood32_stream": {
+        "lr_iso": 0.002322,
+        "case0_drop": 4.0486,
+        "sequential_edits": {
+          "10": {
+            "efficacy": 0.0,
+            "paraphrase": 0.0,
+            "specificity": 0.8333,
+            "harmonic_mean": 0.0,
+            "val_drift": -0.0
+          },
+          "25": {
+            "efficacy": 0.04,
+            "paraphrase": 0.08,
+            "specificity": 0.84,
+            "harmonic_mean": 0.0775,
+            "val_drift": 0.0002
+          },
+          "50": {
+            "efficacy": 0.0,
+            "paraphrase": 0.08,
+            "specificity": 0.8667,
+            "harmonic_mean": 0.0,
+            "val_drift": 0.0002,
+            "arc_c": 0.4875,
+            "world40": 0.9
+          },
+          "100": {
+            "efficacy": 0.01,
+            "paraphrase": 0.07,
+            "specificity": 0.84,
+            "harmonic_mean": 0.026,
+            "val_drift": 0.0002,
+            "arc_c": 0.4875,
+            "world40": 0.9
+          }
+        },
+        "elapsed_sec": 669.0
+      }
+    }
+  }
+}

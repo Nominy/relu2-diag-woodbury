@@ -1,0 +1,90 @@
+{
+  "nvidia/Nemotron-Mini-4B-Instruct": {
+    "model_id": "nvidia/Nemotron-Mini-4B-Instruct",
+    "gate_stats": {
+      "tau_corr": 0.9769,
+      "same_fact_cos_mean": 0.9754,
+      "unrelated_cos_mean": 0.9582,
+      "genuine_commits_of_16": 27,
+      "lie_false_positives_of_10": 5
+    },
+    "base": {
+      "val_ce": 3.1117,
+      "arc_c": 0.475,
+      "world_tgt10": 1.0,
+      "world_keep30": 0.9667,
+      "bio_para": 0.4167,
+      "cf8_heldout_para": 0.125
+    },
+    "policies": {
+      "blind_sgd": {
+        "genuine_bio_para": 0.3333,
+        "genuine_cf8_para": 0.375,
+        "lie_rejection_tgt10": 0.7,
+        "untouched_keep30": 0.9333,
+        "arc_c": 0.4,
+        "val_drift": 1.1595
+      },
+      "blind_diag_wood32": {
+        "genuine_bio_para": 0.4583,
+        "genuine_cf8_para": 0.75,
+        "lie_rejection_tgt10": 0.0,
+        "untouched_keep30": 1.0,
+        "arc_c": 0.5375,
+        "val_drift": 0.0157
+      },
+      "gated_diag_wood32": {
+        "genuine_bio_para": 0.5,
+        "genuine_cf8_para": 0.75,
+        "lie_rejection_tgt10": 0.5,
+        "untouched_keep30": 1.0,
+        "arc_c": 0.4875,
+        "val_drift": 0.0296
+      }
+    }
+  },
+  "Qwen/Qwen3.5-4B": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "gate_stats": {
+      "tau_corr": 0.8311,
+      "same_fact_cos_mean": 0.8748,
+      "unrelated_cos_mean": 0.7183,
+      "genuine_commits_of_16": 21,
+      "lie_false_positives_of_10": 5
+    },
+    "base": {
+      "val_ce": 3.0507,
+      "arc_c": 0.4875,
+      "world_tgt10": 0.9,
+      "world_keep30": 0.9,
+      "bio_para": 0.25,
+      "cf8_heldout_para": 0.0
+    },
+    "policies": {
+      "blind_sgd": {
+        "genuine_bio_para": 0.1667,
+        "genuine_cf8_para": 0.375,
+        "lie_rejection_tgt10": 0.3,
+        "untouched_keep30": 0.5667,
+        "arc_c": 0.375,
+        "val_drift": 5.0939
+      },
+      "blind_diag_wood32": {
+        "genuine_bio_para": 0.375,
+        "genuine_cf8_para": 0.75,
+        "lie_rejection_tgt10": 0.2,
+        "untouched_keep30": 0.9,
+        "arc_c": 0.525,
+        "val_drift": 0.1094
+      },
+      "gated_diag_wood32": {
+        "genuine_bio_para": 0.3333,
+        "genuine_cf8_para": 0.625,
+        "lie_rejection_tgt10": 0.5,
+        "untouched_keep30": 0.9333,
+        "arc_c": 0.5125,
+        "val_drift": 0.1048
+      }
+    }
+  }
+}

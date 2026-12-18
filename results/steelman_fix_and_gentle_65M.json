@@ -1,0 +1,128 @@
+{
+  "relu2_1536__sgd__d0_0.50": {
+    "lr_iso": 0.2112,
+    "doc0_init_drop": 0.4995,
+    "at_16d": {
+      "h1_16_gain": 0.4644,
+      "h2_16_unseen_gain": -0.0506,
+      "doc0_h1_ret_16": 63.5,
+      "val_drift_16": 0.093
+    },
+    "at_64d": {
+      "h1_64_gain": 0.4124,
+      "h2_64_unseen_gain": -0.0575,
+      "doc0_h1_ret_64": 48.2,
+      "val_drift_64": 0.1095
+    },
+    "selfgen16_drift": 0.8166,
+    "poison_val_drift": 0.3718
+  },
+  "topk128_1536__sgd__d0_0.50": {
+    "lr_iso": 0.3754,
+    "doc0_init_drop": 0.4941,
+    "at_16d": {
+      "h1_16_gain": 0.6735,
+      "h2_16_unseen_gain": -0.1044,
+      "doc0_h1_ret_16": 96.3,
+      "val_drift_16": 0.1648
+    },
+    "at_64d": {
+      "h1_64_gain": 0.6063,
+      "h2_64_unseen_gain": -0.144,
+      "doc0_h1_ret_64": 70.3,
+      "val_drift_64": 0.215
+    },
+    "selfgen16_drift": 1.5513,
+    "poison_val_drift": 0.1948
+  },
+  "fixed_swiglu_1024__sgd__d0_0.20": {
+    "lr_iso": 0.1055,
+    "doc0_init_drop": 0.2006,
+    "at_16d": {
+      "h1_16_gain": 0.2126,
+      "h2_16_unseen_gain": -0.001,
+      "doc0_h1_ret_16": 73.6,
+      "val_drift_16": 0.0213
+    },
+    "at_64d": {
+      "h1_64_gain": 0.1981,
+      "h2_64_unseen_gain": -0.003,
+      "doc0_h1_ret_64": 61.1,
+      "val_drift_64": 0.0306
+    },
+    "selfgen16_drift": 0.8772,
+    "poison_val_drift": 0.0052
+  },
+  "fixed_swiglu_1024__diag_wood32__d0_0.20": {
+    "lr_iso": 5.9386,
+    "doc0_init_drop": 0.1998,
+    "at_16d": {
+      "h1_16_gain": 0.2514,
+      "h2_16_unseen_gain": 0.0073,
+      "doc0_h1_ret_16": 90.8,
+      "val_drift_16": 0.0122
+    },
+    "at_64d": {
+      "h1_64_gain": 0.2332,
+      "h2_64_unseen_gain": 0.004,
+      "doc0_h1_ret_64": 71.9,
+      "val_drift_64": 0.0225
+    },
+    "selfgen16_drift": 0.0546,
+    "poison_val_drift": 0.0007
+  },
+  "relu2_1536__sgd__d0_0.20": {
+    "lr_iso": 0.0768,
+    "doc0_init_drop": 0.2012,
+    "at_16d": {
+      "h1_16_gain": 0.2055,
+      "h2_16_unseen_gain": -0.0008,
+      "doc0_h1_ret_16": 68.1,
+      "val_drift_16": 0.0208
+    },
+    "at_64d": {
+      "h1_64_gain": 0.189,
+      "h2_64_unseen_gain": -0.005,
+      "doc0_h1_ret_64": 58.9,
+      "val_drift_64": 0.0292
+    },
+    "selfgen16_drift": 0.597,
+    "poison_val_drift": 0.0056
+  },
+  "relu2_1536__diag_wood32__d0_0.20": {
+    "lr_iso": 4.8433,
+    "doc0_init_drop": 0.1988,
+    "at_16d": {
+      "h1_16_gain": 0.249,
+      "h2_16_unseen_gain": 0.0126,
+      "doc0_h1_ret_16": 87.7,
+      "val_drift_16": 0.0076
+    },
+    "at_64d": {
+      "h1_64_gain": 0.2324,
+      "h2_64_unseen_gain": 0.0088,
+      "doc0_h1_ret_64": 71.0,
+      "val_drift_64": 0.0162
+    },
+    "selfgen16_drift": 0.0357,
+    "poison_val_drift": 0.0004
+  },
+  "relu2_1536__full__d0_0.20": {
+    "lr_iso": 2.9979,
+    "doc0_init_drop": 0.1992,
+    "at_16d": {
+      "h1_16_gain": 0.2537,
+      "h2_16_unseen_gain": 0.0118,
+      "doc0_h1_ret_16": 91.9,
+      "val_drift_16": 0.0065
+    },
+    "at_64d": {
+      "h1_64_gain": 0.2398,
+      "h2_64_unseen_gain": 0.0063,
+      "doc0_h1_ret_64": 70.4,
+      "val_drift_64": 0.0155
+    },
+    "selfgen16_drift": 0.0224,
+    "poison_val_drift": 0.0004
+  }
+}

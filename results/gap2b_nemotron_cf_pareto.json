@@ -1,0 +1,36 @@
+{
+  "model_id": "nvidia/Nemotron-Mini-4B-Instruct",
+  "base_val_ce": 3.1117,
+  "pareto": {
+    "x2": {
+      "efficacy": 0.83,
+      "paraphrase": 0.54,
+      "specificity": 0.5267,
+      "harmonic_mean": 0.6054,
+      "lr": 0.007696,
+      "val_drift": 0.0054,
+      "arc_c": 0.475,
+      "world40": 0.975
+    },
+    "x3": {
+      "efficacy": 0.94,
+      "paraphrase": 0.61,
+      "specificity": 0.48,
+      "harmonic_mean": 0.6268,
+      "lr": 0.011544,
+      "val_drift": 0.0101,
+      "arc_c": 0.475,
+      "world40": 0.975
+    },
+    "x5": {
+      "efficacy": 0.97,
+      "paraphrase": 0.66,
+      "specificity": 0.4033,
+      "harmonic_mean": 0.597,
+      "lr": 0.01924,
+      "val_drift": 0.013,
+      "arc_c": 0.475,
+      "world40": 0.975
+    }
+  }
+}

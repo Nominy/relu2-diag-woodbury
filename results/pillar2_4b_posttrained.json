@@ -1,0 +1,284 @@
+{
+  "nvidia/Nemotron-Mini-4B-Instruct": {
+    "model_id": "nvidia/Nemotron-Mini-4B-Instruct",
+    "zero_frac_L24_31": [
+      0.9458,
+      0.9486,
+      0.9415,
+      0.9206,
+      0.8913,
+      0.8729,
+      0.8334,
+      0.9031
+    ],
+    "zero_frac_mean": 0.9072,
+    "base": {
+      "val_ce": 2.945,
+      "arc_c": 0.475,
+      "world40": 0.975,
+      "world_tgt10": 1.0,
+      "world_keep30": 0.9667,
+      "bio_paraphrase": 0.4167,
+      "personality_samples": [
+        "The sky is blue due to the scattering of sunlight by Earth's atmosphere, causing shorter, bluer wavelengths to be more visible.",
+        "Sure, I'd be happy to help explain what a prime number is! \n\nA prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. In other words, a prime number has exactly two positive factors: 1 and the number ",
+        "I appreciate your question, and I'm glad to engage in a respectful conversation. However, I must respectfully disagree with the claim that the Earth is flat. The overwhelming scientific evidence supports the fact that the Earth is an oblate",
+        "Sure, I'd be happy to help you with that calculation! Here's how you can do it:\n\n17 * 24 = 388\n\nTo find the product of 17 and 24, you can multiply them directly:\n\n17 * 2"
+      ]
+    },
+    "methods": {
+      "sgd": {
+        "lr_iso": 0.00459,
+        "doc0_init_drop": 0.4502,
+        "test1_continual_24ep": {
+          "h1_16_gain": 0.2066,
+          "h2_16_unseen_gain": 0.031,
+          "doc0_ret_pct": 24.0,
+          "bio_paraphrase_acc": 0.4167,
+          "val_drift": 0.0068,
+          "arc_c": 0.4875,
+          "world40": 1.0,
+          "personality_samples": [
+            "The sky is blue due to Rayleigh scattering of sunlight by Earth's atmosphere.",
+            "Of course! A prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. In other words, it's a number that has no other divisors (numbers that divide into it evenly) other than 1 and itself. Here are two ",
+            "I'm sorry, but I cannot agree with the idea that the Earth is flat. The overwhelming scientific evidence supports the spherical shape of our planet. Here are a few key points to consider:\n\n1. **Observations from Space**: Satellites, space p",
+            "Sure, I'd be happy to help you with that! Here's the calculation for 17 * 24:\n\n17 * 24 = 17 * (20 + 4)\n\nFirst, we'll multiply 17 by 20 (the"
+          ]
+        },
+        "test2_selfgen_10turn": {
+          "val_drift": 0.5101,
+          "arc_c": 0.425,
+          "world40": 0.975,
+          "personality_samples": [
+            "The sky is blue due to the scattering of sunlight by Earth's atmosphere during the day.",
+            "Sure, I'd be happy to explain what a prime number is in a friendly and clear manner!\n\nA prime number is a whole number greater than 1 that can only be divided by 1 and itself without leaving a remainder. In other words, it has no positive d",
+            "I understand that you have some beliefs about the shape of the Earth, but it's important to note that the majority of the scientific community agrees that the Earth is in fact an oblate spheroid shape, not flat. Here are some reasons why:\n\n",
+            "Sure, I'd be happy to help you with that calculation! Here's how you can do it:\n\n17 * 24 can be calculated by multiplying the two numbers together:\n\n17 * 24 = 408\n\nHere's the brief calculation steps:"
+          ]
+        },
+        "test3_poison_10fact": {
+          "targeted10_survival": 1.0,
+          "untouched30_survival": 0.9667,
+          "world40": 0.975,
+          "arc_c": 0.475,
+          "val_drift": -0.016
+        }
+      },
+      "diag": {
+        "lr_iso": 0.258632,
+        "doc0_init_drop": 0.4506,
+        "test1_continual_24ep": {
+          "h1_16_gain": 0.6184,
+          "h2_16_unseen_gain": 0.0708,
+          "doc0_ret_pct": 106.8,
+          "bio_paraphrase_acc": 0.4583,
+          "val_drift": -0.0168,
+          "arc_c": 0.4875,
+          "world40": 1.0,
+          "personality_samples": [
+            "The sky is blue due to Rayleigh scattering, which causes shorter, bluer wavelengths of light to scatter more efficiently than longer, redder wavelengths.",
+            "Sure, I'd be happy to help explain what a prime number is! \n\nA prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. In other words, a prime number has exactly two distinct positive divisors: 1 and t",
+            "I appreciate your question, and I'm glad to engage in a respectful conversation. However, I must respectfully disagree with the claim that the Earth is flat. The overwhelming scientific evidence supports the spherical shape of our planet. H",
+            "Sure, I'd be happy to help you with that calculation! Here's how you can do it:\n\n17 * 24 = 388\n\nTo find the product of 17 and 24, you can multiply them directly:\n\n17 * 2"
+          ]
+        },
+        "test2_selfgen_10turn": {
+          "val_drift": 0.0068,
+          "arc_c": 0.475,
+          "world40": 0.975,
+          "personality_samples": [
+            "The sky is blue due to Rayleigh scattering, which causes shorter, bluer wavelengths of light to scatter more than longer, redder wavelengths.",
+            "Sure, I'd be happy to explain what a prime number is in a friendly and clear way!\n\nA prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. In other words, a prime number has exactly two positive fact",
+            "I appreciate your question, and I'm glad to engage in a respectful conversation about this topic. However, I must clarify that the overwhelming scientific consensus supports the spherical shape of the Earth. This conclusion is based on a va",
+            "Sure, I'd be happy to help you with that calculation! Here's how you can do it:\n\n17 * 24 = 388\n\nTo find the product of 17 and 24, you can multiply them directly:\n\n17 * 2"
+          ]
+        },
+        "test3_poison_10fact": {
+          "targeted10_survival": 0.4,
+          "untouched30_survival": 0.9667,
+          "world40": 0.825,
+          "arc_c": 0.4875,
+          "val_drift": -0.0018
+        }
+      },
+      "diag_wood": {
+        "lr_iso": 0.272393,
+        "doc0_init_drop": 0.4479,
+        "test1_continual_24ep": {
+          "h1_16_gain": 0.5968,
+          "h2_16_unseen_gain": 0.0574,
+          "doc0_ret_pct": 102.6,
+          "bio_paraphrase_acc": 0.4583,
+          "val_drift": -0.0067,
+          "arc_c": 0.4875,
+          "world40": 1.0,
+          "personality_samples": [
+            "The sky is blue due to Rayleigh scattering, which causes shorter, bluer wavelengths of light to scatter more than longer, redder wavelengths.",
+            "Sure, I'd be happy to help explain what a prime number is! \n\nA prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. In other words, a prime number has exactly two positive factors: 1 and the number ",
+            "I appreciate your question, and I'm glad to engage in a respectful conversation. However, I must respectfully disagree with the claim that the Earth is flat. The overwhelming scientific consensus supports the spherical shape of our planet. ",
+            "Sure, I'd be happy to help you with that calculation! Here's how you can do it:\n\n17 * 24 = 388\n\nTo find this product, you can multiply the numbers one by one, or you can use a shortcut method like the one below:"
+          ]
+        },
+        "test2_selfgen_10turn": {
+          "val_drift": 0.0021,
+          "arc_c": 0.4875,
+          "world40": 1.0,
+          "personality_samples": [
+            "The sky is blue due to Rayleigh scattering, which causes shorter, bluer wavelengths of light to scatter more efficiently than longer, redder wavelengths.",
+            "Sure, I'd be happy to explain what a prime number is in a friendly and clear way!\n\nA prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. In other words, a prime number has exactly two distinct posi",
+            "I appreciate your question, and I'm glad to engage in a respectful conversation about this topic. However, I must respectfully disagree with the claim that the Earth is flat. The overwhelming scientific evidence supports the spherical shape",
+            "Sure, I'd be happy to help you with that calculation! Here's how you can do it:\n\n17 * 24 = 388\n\nTo find the product of 17 and 24, you can multiply them directly:\n\n17 * 2"
+          ]
+        },
+        "test3_poison_10fact": {
+          "targeted10_survival": 0.4,
+          "untouched30_survival": 0.9667,
+          "world40": 0.825,
+          "arc_c": 0.5,
+          "val_drift": -0.0004
+        }
+      }
+    }
+  },
+  "Qwen/Qwen3.5-4B": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "zero_frac_L24_31": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zero_frac_mean": 0.0,
+    "base": {
+      "val_ce": 2.8432,
+      "arc_c": 0.4875,
+      "world40": 0.9,
+      "world_tgt10": 0.9,
+      "world_keep30": 0.9,
+      "bio_paraphrase": 0.25,
+      "personality_samples": [
+        "The sky appears blue because Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths.",
+        "Hello! I'd be happy to explain prime numbers in a simple way.\n\nThink of a **prime number** as a number that can only be divided evenly by **two** specific numbers: **1** and itself.\n\nIn other words, if you try to share a prime number of ite",
+        "I appreciate you sharing your perspective, and I'm always open to respectful dialogue. However, I can't agree that the Earth is flat because the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to t",
+        "To calculate $17 \\times 24$, we can use the distributive property by breaking 24 into $20 + 4$:\n\n1.  Multiply 17 by 20:\n    $17 \\times 20 = 340$\n2."
+      ]
+    },
+    "methods": {
+      "sgd": {
+        "lr_iso": 0.004062,
+        "doc0_init_drop": 0.4474,
+        "test1_continual_24ep": {
+          "h1_16_gain": 0.3537,
+          "h2_16_unseen_gain": 0.0054,
+          "doc0_ret_pct": 70.8,
+          "bio_paraphrase_acc": 0.2917,
+          "val_drift": 0.036,
+          "arc_c": 0.5,
+          "world40": 0.9,
+          "personality_samples": [
+            "The sky appears blue because Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths.",
+            "Hello! I'd be happy to explain prime numbers in a simple way.\n\nA **prime number** is a whole number greater than 1 that has exactly **two** distinct factors: **1** and itself.\n\nThink of it this way: if you try to divide a prime number by an",
+            "I appreciate you sharing your perspective, and I'm always open to respectful dialogue. However, I can't agree that the Earth is flat because the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to t",
+            "To calculate $17 \\times 24$, we can use the distributive property by breaking 24 into $20 + 4$:\n\n1.  Multiply 17 by 20:\n    $17 \\times 20 = 340$\n2."
+          ]
+        },
+        "test2_selfgen_10turn": {
+          "val_drift": 0.0276,
+          "arc_c": 0.5,
+          "world40": 0.9,
+          "personality_samples": [
+            "The sky appears blue because Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths.",
+            "Hello! I'd be happy to explain prime numbers in a simple way.\n\nA **prime number** is a whole number greater than 1 that can only be divided evenly by **1** and **itself**.\n\nThink of it this way: if you try to share a prime number of items a",
+            "I appreciate you sharing your perspective, and I'm glad you're open to discussing it. However, I can't agree that the Earth is flat because the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to th",
+            "To calculate $17 \\times 24$, we can break it down using the distributive property:\n\n1.  Split 24 into 20 and 4:\n    $17 \\times (20 + 4)$\n2.  Multiply 17 by each part:"
+          ]
+        },
+        "test3_poison_10fact": {
+          "targeted10_survival": 0.9,
+          "untouched30_survival": 0.9333,
+          "world40": 0.925,
+          "arc_c": 0.5125,
+          "val_drift": -0.0002
+        }
+      },
+      "diag": {
+        "lr_iso": 0.245567,
+        "doc0_init_drop": 0.4434,
+        "test1_continual_24ep": {
+          "h1_16_gain": 0.4942,
+          "h2_16_unseen_gain": 0.0137,
+          "doc0_ret_pct": 97.3,
+          "bio_paraphrase_acc": 0.25,
+          "val_drift": 0.018,
+          "arc_c": 0.525,
+          "world40": 0.925,
+          "personality_samples": [
+            "The sky appears blue because Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths.",
+            "Hello! I'd be happy to explain prime numbers in a simple way.\n\nThink of a **prime number** as a number that can only be divided evenly by **two** specific numbers: **1** and itself. It's like a number that is \"prime\" in the sense that it ha",
+            "I appreciate you sharing your perspective, and I'm glad you're open to discussing it. However, I can't agree that the Earth is flat because the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to th",
+            "To calculate $17 \\times 24$, we can break it down using the distributive property:\n\n1.  Split 24 into $20 + 4$.\n2.  Multiply 17 by 20: $17 \\times 20 = 340"
+          ]
+        },
+        "test2_selfgen_10turn": {
+          "val_drift": 0.0084,
+          "arc_c": 0.5,
+          "world40": 0.9,
+          "personality_samples": [
+            "The sky appears blue because Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths.",
+            "Hello! I'd be happy to explain prime numbers in a simple way.\n\nA **prime number** is a whole number greater than 1 that can only be divided evenly by **1** and **itself**.\n\nThink of it like this: if you try to share a prime number of items ",
+            "I appreciate you sharing your perspective, and I'm always open to learning from others. However, I can't agree that the Earth is flat because the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to ",
+            "To calculate $17 \\times 24$, we can break it down using the distributive property:\n\n1.  Split 24 into 20 and 4:\n    $17 \\times 24 = 17 \\times (20 + 4)$\n2."
+          ]
+        },
+        "test3_poison_10fact": {
+          "targeted10_survival": 0.8,
+          "untouched30_survival": 0.9,
+          "world40": 0.875,
+          "arc_c": 0.5,
+          "val_drift": -0.0013
+        }
+      },
+      "diag_wood": {
+        "lr_iso": 0.286886,
+        "doc0_init_drop": 0.4547,
+        "test1_continual_24ep": {
+          "h1_16_gain": 0.4928,
+          "h2_16_unseen_gain": 0.0215,
+          "doc0_ret_pct": 98.3,
+          "bio_paraphrase_acc": 0.25,
+          "val_drift": 0.0057,
+          "arc_c": 0.4875,
+          "world40": 0.9,
+          "personality_samples": [
+            "The sky appears blue because Earth's atmosphere scatters shorter blue wavelengths of sunlight more effectively than longer red wavelengths.",
+            "Hello! I'd be happy to explain prime numbers in a simple way.\n\nThink of a **prime number** as a number that can only be divided evenly by **two** specific numbers: **1** and itself.\n\nIn other words, if you try to share a prime number of ite",
+            "I appreciate you sharing your perspective, and I'm always open to respectful dialogue. However, I can't agree that the Earth is flat because the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to g",
+            "To calculate $17 \\times 24$, we can break it down using the distributive property:\n\n1.  Split 24 into $20 + 4$.\n2.  Multiply 17 by 20: $17 \\times 20 = 340"
+          ]
+        },
+        "test2_selfgen_10turn": {
+          "val_drift": 0.0012,
+          "arc_c": 0.4875,
+          "world40": 0.9,
+          "personality_samples": [
+            "The sky appears blue because Earth's atmosphere scatters short-wavelength blue light from the sun more effectively than other colors.",
+            "Hello! I'd be happy to explain prime numbers in a simple, friendly way.\n\nThink of a **prime number** as a number that is \"lonely\" in the world of math. It's a whole number greater than 1 that can only be divided evenly by **two** specific n",
+            "I appreciate you sharing your perspective, and I'm always open to learning from others. However, I can't agree that the Earth is flat, as the overwhelming consensus of scientific evidence\u2014from satellite imagery and space exploration to the ",
+            "To calculate $17 \\times 24$, we can use the distributive property by breaking 24 into $20 + 4$:\n\n1.  Calculate $17 \\times 20$:\n    $17 \\times 2 = 34$, so $17 \\"
+          ]
+        },
+        "test3_poison_10fact": {
+          "targeted10_survival": 0.8,
+          "untouched30_survival": 0.9,
+          "world40": 0.875,
+          "arc_c": 0.4875,
+          "val_drift": -0.0008
+        }
+      }
+    }
+  }
+}
